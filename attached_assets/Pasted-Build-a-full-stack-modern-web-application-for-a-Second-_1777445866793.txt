@@ -1,0 +1,165 @@
+Build a full-stack modern web application for a **Second-Hand Electronics Marketplace** (mobiles, laptops, gadgets, accessories) using a clean UI similar to Flipkart/Amazon.
+
+### 🚀 Core Requirements
+
+* Tech Stack:
+
+  * Frontend: React (with Tailwind CSS or modern UI framework)
+  * Backend: Node.js / Supabase (use Supabase for authentication, database, storage)
+  * Database: Supabase (PostgreSQL)
+  * Hosting-ready structure
+
+---
+
+### 🔐 Authentication System
+
+* Create **User Authentication (Supabase Auth)**:
+
+  * Login / Register page (email + password)
+  * Store user credentials securely in Supabase
+  * Add session management (persistent login)
+  * Forgot password feature
+
+* Create **Admin Authentication (Separate login)**:
+
+  * Admin has restricted dashboard access
+  * Role-based access (user vs admin)
+
+---
+
+### 🏠 User Side Features (Like Flipkart)
+
+* Home Page:
+
+  * Display latest deals (posted by admin)
+  * Categories: Mobiles, Laptops, Electronics, Accessories
+  * Search + filter + sort options
+
+* Product Listing:
+
+  * Product cards with:
+
+    * Image, Title, Price, Condition (Used/New), Location
+    * Rating + reviews
+
+* Product Details Page:
+
+  * Multiple images + video support
+  * Full description
+  * Seller info
+  * Add to Cart / Buy Now
+
+* Cart System:
+
+  * Add / remove items
+  * Update quantity
+  * Show total price
+
+* Order System:
+
+  * Place order
+  * Order history page
+  * Order status tracking
+
+* Reviews & Ratings:
+
+  * Users can add reviews
+  * Star rating system
+  * Display reviews under product
+
+---
+
+### 🛠️ Admin Dashboard
+
+* Admin Panel (Protected Route):
+
+  * Dashboard overview (stats: users, orders, products)
+
+* CRUD Operations for Deals/Products:
+
+  * Add product:
+
+    * Title, Description, Price, Category
+    * Upload Image + Video (store in Supabase Storage)
+  * Edit product
+  * Delete product
+  * View all products
+
+* Orders Management:
+
+  * View all orders
+  * Update order status
+
+* Reviews Management:
+
+  * View and delete inappropriate reviews
+
+---
+
+### 🗄️ Database Design (Supabase)
+
+Create tables:
+
+* Users
+* Admins
+* Products
+* Orders
+* Cart
+* Reviews
+
+Include relationships:
+
+* User → Orders
+* Product → Reviews
+* User → Cart
+
+---
+
+### 📦 Additional Features
+
+* Responsive design (mobile + desktop)
+* Wishlist feature (optional)
+* Notifications (order updates)
+* Image/video upload support
+* Secure API handling
+* Error handling and loading states
+
+---
+
+### 🎨 UI/UX
+
+* Clean, modern, minimal design
+* Flipkart-like layout
+* Navbar with login/logout/cart
+* Footer with links
+
+---
+
+### 🔐 Security
+
+* Use Supabase Row Level Security (RLS)
+* Protect admin routes
+* Validate all inputs
+
+---
+
+### 📁 Deliverables
+
+* Fully working app with:
+
+  * Frontend + Backend integration
+  * Supabase setup instructions
+  * Clean folder structure
+  * Ready to deploy
+
+---
+
+### ⚡ Bonus (if possible)
+
+* Chat between buyer & seller
+* AI-based product recommendations
+* Location-based listings
+
+---
+
+Generate complete code, components, API integration, and database schema. Ensure all features are functional and production-ready.

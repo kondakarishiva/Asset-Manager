@@ -1,0 +1,86 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "Cesw9iaIKECY4R54_RhsC"
+uri = "file://attached_assets/stock_images/smartphones_1.jpg"
+type = "image"
+title = "Apple iPhone 13 second hand smartphone product photo on white background"
+
+[[outputs]]
+id = "UzdYjzVQ1YUsX1vTsJkKJ"
+uri = "file://attached_assets/stock_images/smartphones_2.jpg"
+type = "image"
+title = "Samsung Galaxy S22 used Android phone product photo on white background"
+
+[[outputs]]
+id = "WZagcMnbpfokfQmopnU3k"
+uri = "file://attached_assets/stock_images/smartphones_3.jpg"
+type = "image"
+title = "OnePlus Nord refurbished smartphone product photo on white background"
+
+[[outputs]]
+id = "v7nv-m2qZv5QwVGCbodf4"
+uri = "file://attached_assets/stock_images/laptops_4.jpg"
+type = "image"
+title = "MacBook Pro laptop product photo on white background"
+
+[[outputs]]
+id = "OVErYw4jO4A8cswwbMnFN"
+uri = "file://attached_assets/stock_images/laptops_5.jpg"
+type = "image"
+title = "Dell XPS 13 laptop product photo on white background"
+
+[[outputs]]
+id = "KkTzU-qG9C4BCgqU1n2lk"
+uri = "file://attached_assets/stock_images/laptops_6.jpg"
+type = "image"
+title = "ThinkPad business laptop product photo on white background"
+
+[[outputs]]
+id = "dj0SgGdbrQa51QBLemSbx"
+uri = "file://attached_assets/stock_images/audio_7.jpg"
+type = "image"
+title = "Sony WH-1000XM4 wireless headphones product photo on white background"
+
+[[outputs]]
+id = "nu1eBS4u4ar2PMTAovWJm"
+uri = "file://attached_assets/stock_images/audio_8.jpg"
+type = "image"
+title = "Apple AirPods Pro earbuds product photo on white background"
+
+[[outputs]]
+id = "lGx7VzxlJGubFLcNe-EzZ"
+uri = "file://attached_assets/stock_images/audio_9.jpg"
+type = "image"
+title = "JBL bluetooth speaker product photo on white background"
+
+[[outputs]]
+id = "kwOPZu6gkczAxECNWi8ij"
+uri = "file://attached_assets/stock_images/cameras_10.jpg"
+type = "image"
+title = "Canon EOS DSLR camera product photo on white background"
+
+[[outputs]]
+id = "Ki_9p4cG3e-Ux4lt577Wj"
+uri = "file://attached_assets/stock_images/cameras_11.jpg"
+type = "image"
+title = "Sony Alpha mirrorless camera product photo on white background"
+
+[[outputs]]
+id = "hgM4F0i7StyL8csgOUglJ"
+uri = "file://attached_assets/stock_images/accessories_12.jpg"
+type = "image"
+title = "Apple Watch smartwatch product photo on white background"
+
+[[outputs]]
+id = "Od_O4REoM7npfvcKlkmtO"
+uri = "file://attached_assets/stock_images/accessories_13.jpg"
+type = "image"
+title = "iPad tablet product photo on white background"
+
+[[outputs]]
+id = "vgzYp_z1lJMQXD-Qp5-JC"
+uri = "file://attached_assets/stock_images/accessories_14.jpg"
+type = "image"
+title = "Nintendo Switch gaming console product photo on white background"
